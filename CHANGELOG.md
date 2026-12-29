@@ -11,6 +11,8 @@ All notable changes to this project are documented here. The format follows
   PR template, CODEOWNERS, pre-commit, seed ADRs 0001–0004.
 - Repo hygiene: proprietary LICENSE, SECURITY.md, issue templates, Dependabot, tag-driven
   release workflow, .editorconfig; Gate 1 milestone with one issue per open criterion.
+- Gate 1 criteria B7 (plausibility check on the Inputs sheet) and F4 (plausibility check on the
+  web entry page), added by owner decision on 2026-12-29 per ADR 0006.
 
 ## [0.1.0] — 2026-10-24
 

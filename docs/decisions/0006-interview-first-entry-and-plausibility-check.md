@@ -26,5 +26,5 @@
 ## Consequences
 
 - Engine: `plausibility(baseline) -> list[Conflict]` — pure arithmetic, no new data.
-- Proposed addition to Gate 1 (owner to decide): criterion **B7 / F4 — plausibility check shown
-  at entry**. It changes no output; it improves usability and is a differentiator.
+- Gate 1 criterion **B7 / F4 — plausibility check shown at entry**: added by the owner on
+  2026-12-29 (B7 in the workbook, F4 on the web entry page). It changes no output; it improves usability and is a differentiator.
